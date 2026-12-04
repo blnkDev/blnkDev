@@ -18,19 +18,13 @@
 </p>
 
 <!-- <h3 align="center">Web Systems • Interactive Design • Game Development</h3> -->
+# 
 
-## 🚀 About Me
+Desenvolvedor brasileiro. Faço de tudo um pouco, mas principalmente jogos e música, e algumas coisas para web.
 
-💻 Developer focused on building useful, well-structured and scalable projects  
-
-🎮 2D Game Developer specialized in gameplay systems and visual polish  
-
-🌐 Creator of modern and strategic web experiences  
-
-📍 Brazil  
-
+Hoje meu projeto principal é o **Nenfall**, um jogo de combate no Roblox inspirado em Deepwoken e Hunter x Hunter. O combate se baseia em parry, postura e Nen, com progressão.
 ---
-## 🧠 Tech Stack
+## Tech Stack
 
 <h3 align="center">Core Development</h3>
 
@@ -62,38 +56,11 @@
   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/blnkDev/blnkDev/output/github-contribution-grid-snake.svg">
 </picture> -->
 
-# 🍄 Featured Project — Mushring
+## Mushring
 
-<p align="center">
-  <img src="https://img.itch.zone/aW1hZ2UvMjMxMTIxNS8xMzY5NTMxMi5wbmc=/original/CatI4K.png" width="700"/>
-</p>
+Jogo 2D feito na 14ª Alakajam, a partir de um jogo do DaFluffyPotato.
+Quis ver até onde dava chegar em atmosfera usando quase nenhum asset pronto. A iluminação é um sistema que escrevi do zero. Feito no Construct 2, com a arte no Aseprite.
 
-<p align="center">
-  <img src="https://img.itch.zone/aW1nLzEzNjk4NzM0LmdpZg==/original/EQTPom.gif" width="500"/>
-</p>
+![Mushring](https://img.itch.zone/aW1hZ2UvMjMxMTIxNS8xMzY5NTMxMi5wbmc=/original/CatI4K.png)
 
-<p align="center">
-  <a href="https://bol-l.itch.io/">
-    <img src="https://img.shields.io/badge/Play_on_Itch.io-Mushring-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"/>
-  </a>
-</p>
-
-**Mushring** is a 2D aesthetic-driven project designed with a strong focus on gameplay responsiveness, visual clarity and atmosphere.
-
-The project was an exploration of how far visual quality and immersion could be pushed using minimal external assets and custom-built systems.
-
-Inspired by a game created by DaFluffyPotato during the 14th Alakajam.
-
----
-
-### 🧠 Core Design Focus
-- Precise and responsive player movement  
-- Clean, readable and cohesive pixel art  
-- Custom lighting system built from scratch  
-- Strong visual identity and atmosphere  
-
----
-
-### ⚙️ Built With
-- Construct 2  
-- Aseprite  
+[Jogar no itch.io](https://bol-l.itch.io/)
