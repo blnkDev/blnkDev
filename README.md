@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C2BD9&height=180&section=header&text=Oliveira%20Neto&fontSize=40&fontColor=ffffff"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3A3A3A&height=180&section=header&text=Oliveira%20Neto&fontSize=40&fontColor=ffffff"/>
 </p>
 
 Desenvolvedor brasileiro. Faço de tudo um pouco, mas principalmente jogos e música, e algumas coisas para web.
