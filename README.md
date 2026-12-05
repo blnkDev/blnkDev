@@ -2,9 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=3A3A3A&height=180&section=header&text=Oliveira%20Neto&fontSize=40&fontColor=ffffff"/>
 </p>
 
-Desenvolvedor brasileiro. Faço de tudo um pouco, mas principalmente jogos e música, e algumas coisas para web.
+Brazilian developer. I do a bit of everything, but mostly games and music, plus some web stuff.
 
-Hoje meu projeto principal é o **Nenfall**, um jogo de combate no Roblox inspirado em Deepwoken e Hunter x Hunter. O combate se baseia em parry, postura e Nen, com progressão.
+My main project right now is **Nenfall**, a Roblox combat game inspired by Deepwoken and Hunter x Hunter. Combat is built around parrying, posture and Nen, with progression.
 
 ---
 
@@ -36,9 +36,9 @@ Hoje meu projeto principal é o **Nenfall**, um jogo de combate no Roblox inspir
 
 ## Mushring
 
-Jogo 2D feito na 14ª Alakajam, a partir de um jogo do DaFluffyPotato.
-Quis ver até onde dava chegar em atmosfera usando quase nenhum asset pronto. A iluminação é um sistema que escrevi do zero. Feito no Construct 2, com a arte no Aseprite.
+A 2D game made for the 14th Alakajam, based on a game by DaFluffyPotato.
+I wanted to see how much atmosphere I could get while using almost no premade assets. The lighting is a system I wrote from scratch. Made in Construct 2, with the art done in Aseprite.
 
 ![Mushring](https://img.itch.zone/aW1hZ2UvMjMxMTIxNS8xMzY5NTMxMi5wbmc=/original/CatI4K.png)
 
-[Jogar no itch.io](https://bol-l.itch.io/)
+[Play on itch.io](https://bol-l.itch.io/)
