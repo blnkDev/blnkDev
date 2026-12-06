@@ -4,6 +4,8 @@
 
 Brazilian developer. I do a bit of everything, but mostly games and music, plus some web stuff.
 
+Co-Founder & Co-CEO at [@gulosinhos](https://github.com/gulosinhos).
+
 My main project right now is **Nenfall**, a Roblox combat game inspired by Deepwoken and Hunter x Hunter. Combat is built around parrying, posture and Nen, with progression.
 
 ---
